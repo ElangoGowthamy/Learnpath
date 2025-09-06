@@ -1,0 +1,18 @@
+2025-09-02 08:57:41,950 [INFO] FastAPI application initialized
+2025-09-02 08:57:41,964 [INFO] CORS middleware configured
+2025-09-02 08:57:41,974 [INFO] Loading UdemyCleanedTitle.csv
+2025-09-02 08:57:41,993 [INFO] Dataset loaded successfully, rows: 3683
+2025-09-02 08:57:41,994 [INFO] Initializing TF-IDF Vectorizer
+2025-09-02 08:57:42,010 [INFO] TF-IDF Vectorizer initialized
+2025-09-02 08:57:42,011 [INFO] Computing cosine similarity matrix
+2025-09-02 08:57:42,041 [INFO] Cosine similarity matrix computed
+2025-09-02 08:57:42,058 [INFO] Starting Uvicorn server on http://0.0.0.0:8000
+2025-09-02 09:04:00,158 [INFO] FastAPI application initialized
+2025-09-02 09:04:00,158 [INFO] CORS middleware configured
+2025-09-02 09:04:00,158 [INFO] Loading UdemyCleanedTitle.csv
+2025-09-02 09:04:00,202 [INFO] Dataset loaded successfully, rows: 3683
+2025-09-02 09:04:00,202 [INFO] Initializing TF-IDF Vectorizer
+2025-09-02 09:04:00,212 [INFO] TF-IDF Vectorizer initialized
+2025-09-02 09:04:00,212 [INFO] Computing cosine similarity matrix
+2025-09-02 09:04:00,244 [INFO] Cosine similarity matrix computed
+2025-09-02 09:04:00,284 [INFO] Starting Uvicorn server on http://0.0.0.0:8000
